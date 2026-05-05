@@ -1,0 +1,133 @@
+nav {
+    background-color: transparent !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: background-color 0.5s ease;
+}
+
+header nav .nav-container {
+    width: 95%;
+    height: 15vh;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: auto;
+}
+
+header nav .nav-container .logo {
+    width: 20%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav .nav-container .links {
+    width: 50%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+header nav .nav-container .links ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+}
+
+header nav .nav-container .links ul li {
+    display: inline-block;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: bold;
+}
+
+header nav .nav-container .links ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+
+header nav .nav-container .links ul li a:hover {
+    text-decoration-line: underline;
+}
+
+#darkModeBtn, #layoutBtn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Georgia', serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+#darkModeBtn:hover, #layoutBtn:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+nav.scrolled #darkModeBtn, nav.scrolled #layoutBtn {
+    border-color: rgba(0, 0, 0, 0.3) !important;
+    color: white;
+}
+
+nav.scrolled {
+    background-color: #DED3CC !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+header nav .nav-container .links ul li.dropdown {
+    position: relative;
+}
+
+header nav .nav-container .links ul li .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 10px 12px;
+    margin: 8px 0 0 0;
+    background-color: #DED3CC;
+    min-width: 130px;
+    border-radius: 6px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1200;
+}
+
+header nav .nav-container .links ul li .dropdown-menu li {
+    display: block;
+}
+
+header nav .nav-container .links ul li .dropdown-menu li a {
+    color: #7A5035;
+    padding: 5px 0;
+    display: block;
+    white-space: nowrap;
+}
+
+header nav .nav-container .links ul li.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+body.dark-mode header nav .nav-container .links ul li .dropdown-menu {
+    background-color: #2a1f14;
+}
+
+body.dark-mode header nav .nav-container .links ul li .dropdown-menu li a {
+    color: #f0e6d3;
+}

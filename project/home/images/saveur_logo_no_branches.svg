@@ -1,0 +1,24 @@
+<svg width="100%" viewBox="0 0 680 220" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Saveur Restaurant Logo</title>
+  <defs>
+    
+  </defs>
+
+  <!-- Decorative plate circles -->
+  <circle cx="340" cy="110" r="88" fill="none" stroke="#DED3CC" stroke-width="0.6" opacity="0.35" style="fill:none;stroke:rgb(222, 211, 204);color:rgb(255, 255, 255);stroke-width:0.6px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.35;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <circle cx="340" cy="110" r="80" fill="none" stroke="#DED3CC" stroke-width="0.3" opacity="0.25" style="fill:none;stroke:rgb(222, 211, 204);color:rgb(255, 255, 255);stroke-width:0.3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.25;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Top & bottom lines -->
+  <line x1="255" y1="72" x2="425" y2="72" stroke="#DED3CC" stroke-width="0.5" opacity="0.6" style="fill:rgb(0, 0, 0);stroke:rgb(222, 211, 204);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="255" y1="150" x2="425" y2="150" stroke="#DED3CC" stroke-width="0.5" opacity="0.6" style="fill:rgb(0, 0, 0);stroke:rgb(222, 211, 204);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Diamonds -->
+  <polygon points="340,65 344,70 340,75 336,70" fill="#DED3CC" opacity="0.7" style="fill:rgb(222, 211, 204);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.7;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <polygon points="340,145 344,150 340,155 336,150" fill="#DED3CC" opacity="0.7" style="fill:rgb(222, 211, 204);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.7;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Texts -->
+  <text x="340" y="125" text-anchor="middle" style="fill:rgb(122, 80, 53);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Cinzel, Georgia, serif;font-size:52px;font-weight:600;text-anchor:middle;dominant-baseline:auto">SAVEUR</text>
+  <text x="340" y="172" text-anchor="middle" style="fill:rgb(122, 80, 53);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Cormorant Garamond&quot;, Georgia, serif;font-size:13px;font-weight:300;font-style:italic;text-anchor:middle;dominant-baseline:auto">Restaurant &amp; Bar</text>
+  <text x="340" y="58" text-anchor="middle" style="fill:rgb(122, 80, 53);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Cormorant Garamond&quot;, Georgia, serif;font-size:11px;font-weight:300;text-anchor:middle;dominant-baseline:auto">— Fine Dining —</text>
+
+</svg>

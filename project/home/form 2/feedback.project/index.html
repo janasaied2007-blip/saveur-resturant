@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Feedback</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../../shared/navbar.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../../js/theme_1.css">
+</head>
+<body data-page="form 2">
+    <header>
+             <nav class="nav">
+                <div class="nav-container">
+                <div class="logo">
+                    <img src="../project/images/saveur_restaurant_logo_all_white.svg" alt="">
+                </div>
+                <div class="links">
+                    <ul>
+                        <li><a data-page="home" href="../../index.html">HOME</a></li>
+                        <li class="dropdown"><a data-page="menu1" href="#"> MENU</a>
+                            <ul class="dropdown-menu">
+                                <li><a data-page="./menu1" href="../../menu1/web pro/menu2.html">menu1</a></li>
+                                <li><a data-page="./menu2" href="../../menu2/Resturant.menu1/index.html">menu2</a></li>
+                                <li><a data-page="./menu3" href="../../menu3/final_project/index2.html">menu3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown"><a data-page="page2" href="#"> ABOUT</a>
+                            <ul class="dropdown-menu">
+                                <li><a data-page="./page2" href="../../page2/project/HTMLPage1.html">page2</a></li>
+                                <li><a data-page="./page3" href="../../page3/IT team project/chef page.html">page3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown"><a data-page="form1" href="#">CONTACTUS</a>
+                            <ul class="dropdown-menu">
+                                <li><a data-page="./form1" href="../../form1/form1/project/index.html">form1</a></li>
+                                <li><a data-page="./form2" href="#">form2</a></li>
+                            </ul>
+                        </li>
+                       
+                    </ul>
+                </div>
+                </div>
+             </nav> 
+             </header>
+
+    <div class='form-img'>
+     <div class="card">
+    
+    <div class="header">
+        <i class="fa-solid fa-utensils"></i>
+        <h1>SAVEUR</h1>
+        <p>We care about your experience</p>
+    </div>
+
+    <form id="form">
+
+        <div class="input-box">
+            <input type="text" id="name" placeholder="Full Name" required>
+        </div>
+
+        <div class="input-box">
+            <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="input-box">
+            <select id="issue" required>
+                <option value="">Select Issue</option>
+                <option>Late Order</option>
+                <option>Poor Service</option>
+                <option>Food Quality</option>
+                <option>Cleanliness</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <textarea id="message" rows="3" placeholder="Describe your issue..." required></textarea>
+        </div>
+
+        <div class="stars">
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+        </div>
+
+        <button type="submit">Send Feedback</button>
+
+    </form>
+
+    <div id="msg">Feedback Sent Successfully </div>
+
+</div>
+</div>
+
+<script src="../../home/js/index.js"></script>
+<script src="script.js"></script>
+<script src="../../js/theme_1.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+
+.nav-pill-btn {
+  padding: 7px 18px;
+  border-radius: 25px;
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  background: transparent;
+  color: #fff;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, border-color 0.3s, transform 0.2s;
+  white-space: nowrap;
+}
+
+.nav-pill-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+
+nav.scrolled .nav-pill-btn {
+  border-color: #7A5035;
+  color: #7A5035;
+}
+
+nav.scrolled .nav-pill-btn:hover {
+  background: rgba(122, 80, 53, 0.12);
+}
+
+
+
+
+body.dark-mode {
+  background-color: #1a1209 !important;
+  color: #e8ddd0 !important;
+}
+
+
+body.dark-mode nav {
+  background-color: #1a1209 !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.5);
+}
+
+body.dark-mode nav.scrolled {
+  background-color: #1a1209 !important;
+}
+
+body.dark-mode .nav-pill-btn {
+  border-color: rgba(200, 168, 75, 0.8);
+  color: #C8A84B;
+}
+
+body.dark-mode .nav-pill-btn:hover {
+  background: rgba(200, 168, 75, 0.15);
+}
+
+
+body.dark-mode header nav .nav-container .links ul li .dropdown-menu {
+  background-color: #2a1f14 !important;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+body.dark-mode header nav .nav-container .links ul li .dropdown-menu li a {
+  color: #e8c99a !important;
+}
+
+body.dark-mode header nav .nav-container .links ul li .dropdown-menu li a:hover {
+  color: #C8A84B !important;
+}
+
+
+body.dark-mode footer {
+  background-color: #111 !important;
+  color: #a89880 !important;
+}
+
+
+body.dark-mode .content,
+body.dark-mode .home-content {
+  background-color: #1a1209 !important;
+}
+
+body.dark-mode .home-content-p h2 {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .home-content-p p {
+  color: #b0a090 !important;
+}
+
+body.dark-mode .testimonials-section {
+  background-color: #1f160c !important;
+}
+
+body.dark-mode .test-card {
+  background-color: #2a1f14 !important;
+  border-color: #3d2d1e !important;
+}
+
+body.dark-mode .test-top h4 {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .test-card p {
+  color: #b0a090 !important;
+}
+
+
+body.dark-mode .main-title {
+  color: #C8A84B !important;
+}
+
+body.dark-mode .menu-card {
+  background-color: #2a1f14 !important;
+  border-color: #3d2d1e !important;
+}
+
+body.dark-mode .menu-card h3 {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .menu-card p {
+  color: #b0a090 !important;
+}
+
+body.dark-mode .menu-card:hover {
+  background-color: #3d2d1e !important;
+}
+
+body.dark-mode .price {
+  color: #C8A84B !important;
+}
+
+
+body.dark-mode .box {
+  background-color: #2a1f14 !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+}
+
+body.dark-mode table,
+body.dark-mode caption,
+body.dark-mode td,
+body.dark-mode th {
+  color: #e8ddd0 !important;
+  border-color: #4a3828 !important;
+}
+
+body.dark-mode .location-text {
+  color: #C8A84B !important;
+}
+
+body.dark-mode .map-wrapper {
+  border-color: #3d2d1e !important;
+}
+
+body.dark-mode h1 {
+  background-color: #1f160c !important;
+  color: #C8A84B !important;
+}
+
+body.dark-mode .chef {
+  background-color: #2a1f14 !important;
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .chef:hover {
+  background-color: #3d2d1e !important;
+}
+
+body.dark-mode .chef_info,
+body.dark-mode .chef h2,
+body.dark-mode .chef h3,
+body.dark-mode .chef ul,
+body.dark-mode .chef ol,
+body.dark-mode .chef li {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .modern-card {
+  background-color: #2a1f14 !important;
+}
+
+body.dark-mode .modern-card-top h2,
+body.dark-mode .modern-card-top h3 {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .modern-card-body {
+  color: #b0a090 !important;
+}
+
+body.dark-mode .modern-card-body p,
+body.dark-mode .modern-card-body ol,
+body.dark-mode .ach-title {
+  color: #b0a090 !important;
+}
+
+
+body.dark-mode .card {
+  background-color: #2a1f14 !important;
+  border-color: #3d2d1e !important;
+}
+
+body.dark-mode .card h2 {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .card .sub,
+body.dark-mode label {
+  color: #b0a090 !important;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #1a1209 !important;
+  border-color: #4a3828 !important;
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus,
+body.dark-mode textarea:focus {
+  border-color: #C8A84B !important;
+  background-color: #221810 !important;
+}
+
+body.dark-mode button {
+  background-color: #5a3e28 !important;
+}
+
+body.dark-mode button:hover {
+  background-color: #7a5035 !important;
+}
+
+body.dark-mode .form-img::before {
+  background: rgba(10, 7, 3, 0.75) !important;
+}
+
+body.dark-mode .card .header h1,
+body.dark-mode .card .header p {
+  color: #e8ddd0 !important;
+}
+
+body.dark-mode .card .header i {
+  color: #C8A84B !important;
+}
+
+
+@media (max-width: 768px) {
+  .nav-controls {
+    gap: 6px;
+  }
+
+  .nav-pill-btn {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-pill-btn {
+    font-size: 10px;
+    padding: 4px 9px;
+  }
+}

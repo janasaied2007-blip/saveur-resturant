@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book a Table</title>
+  <link rel="stylesheet" href="./index.css"/>
+  <link rel="stylesheet" href="../../../shared/navbar.css">
+  <link rel="stylesheet" href="../../../js/theme_1.css">
+</head>
+<body data-page="form1" >
+  <header>
+             <nav class="nav">
+                <div class="nav-container">
+                <div class="logo">
+                    <img src="../project/images/saveur_restaurant_logo_all_white.svg" alt="">
+                </div>
+                <div class="links">
+                    <ul>
+                        <li><a data-page="home" href="../../../index.html">HOME</a></li>
+                        <li class="dropdown"><a data-page="menu1" href="#"> MENU</a>
+                            <ul class="dropdown-menu">
+                                <li><a data-page="./menu1" href="../../../menu1/web pro/menu2.html">menu1</a></li>
+                                <li><a data-page="./menu2" href="../../../menu2/Resturant.menu1/index.html">menu2</a></li>
+                                <li><a data-page="./menu3" href="../../../menu3/final_project/index2.html">menu3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown"><a data-page="page2" href="#"> ABOUT</a>
+                            <ul class="dropdown-menu">
+                                <li><a data-page="./page2" href="../../../page2/project/HTMLPage1.html">page2</a></li>
+                                <li><a data-page="./page3" href="../../../page3/IT team project/chef page.html">page3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown"><a data-page="form1" href="#">CONTACTUS</a>
+                            <ul class="dropdown-menu">
+                                <li><a data-page="./form1" href="#">form1</a></li>
+                                <li><a data-page="./form2" href="../../../form 2/feedback.project/index.html">form2</a></li>
+                            </ul>
+                        </li>
+                       
+                    </ul>
+                </div>
+                </div>
+             </nav> 
+             </header>
+
+<div class="card">
+  <h2>Book a Table</h2>
+  <p class="sub">Fill in your details and we'll confirm your reservation.</p>
+
+  <div class="field">
+    <label>Name</label>
+    <input type="text" id="name" placeholder="Your full name">
+  </div>
+
+  <div class="field">
+    <label>Phone</label>
+    <input type="tel" id="phone" placeholder="+20 1XX XXX XXXX">
+  </div>
+
+  <div class="field">
+    <label>Date</label>
+    <input type="date" id="date">
+  </div>
+
+  <div class="field">
+    <label>Guests</label>
+    <select id="guests">
+      <option value="">Select</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5+</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label>Note (optional)</label>
+    <textarea id="note" placeholder="Any special requests?"></textarea>
+  </div>
+
+  <button onclick="submit()">Reserve Now</button>
+
+  <div class="success" id="msg">Reservation confirmed! We'll contact you soon.</div>
+</div>
+
+<script src="../../../home/js/index.js"></script>
+<script src="./script.js"></script>
+<script src="../../../js/theme_1.js"></script>
+
+</body>
+</html>
